@@ -207,8 +207,8 @@ main {
 }
 
 .card_container {
-	justify-content: start;
-	gap: 4px;
+	justify-content: center;
+	row-gap: 8px;
 }
 
 .card {
